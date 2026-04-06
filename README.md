@@ -53,3 +53,43 @@ This project helps in understanding:
 ---
 
 ## 📂 Project Structure
+hardware-sim-logisim/
+│── logic-gates/
+│── alu/
+│── memory/
+│── ram-2x4/
+│── screenshots/ (optional)
+│── README.md
+
+---
+
+## ▶️ How to Run
+
+1. Install Logisim-evolution  
+2. Open any `.circ` file in Logisim  
+3. Run the simulation using:
+   - Input switches
+   - Clock signals (if applicable)
+4. Observe outputs via LEDs or displays  
+
+---
+
+## 🚀 Future Improvements
+
+- Expand RAM to larger sizes (e.g., 8×8, 16×16)  
+- Implement registers and buses  
+- Build a simple CPU  
+- Add instruction execution simulation  
+
+---
+
+## 👩‍💻 Author
+
+**Erjola Latifllari**  
+- GitHub: https://github.com/erjolalatifllari  
+
+---
+
+## 📄 License
+
+This project is for educational purposes. You can modify and use it freely.
