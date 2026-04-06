@@ -52,17 +52,6 @@ This project helps in understanding:
 
 ---
 
-## 📂 Project Structure
-hardware-sim-logisim/
-│── logic-gates/
-│── alu/
-│── memory/
-│── ram-2x4/
-│── screenshots/ (optional)
-│── README.md
-
----
-
 ## ▶️ How to Run
 
 1. Install Logisim-evolution  
